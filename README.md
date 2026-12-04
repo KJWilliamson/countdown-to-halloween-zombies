@@ -3,5 +3,3 @@
 
 https://countdown-to-halloween-zombies.netlify.app/
 ![zombies](screenshot.jpg)
-
-
